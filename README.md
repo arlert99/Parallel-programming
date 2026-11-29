@@ -38,8 +38,8 @@
 ├── lab4/ # CUDA 
 | ├── main.cu              
 │ ├── verify.py                           
-│ ├── graph_time_mpi.png       
-│ ├── graph_speedup_mpi.png     
+│ ├── graph_time_cuda.png       
+│ ├── graph_speedup_cuda.png     
 │ └── README.md 
 │
 │── .gitignore
