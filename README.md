@@ -7,7 +7,7 @@
 | 1 | Последовательное перемножение матриц | — | [Отчёт](lab1/README.md) |
 | 2 | Параллельное перемножение | OpenMP | [Отчёт](lab2/README.md) |
 | 3 | Параллельное перемножение | MPI | [Отчет](lab3/README.md) |
-| 4 | Параллельное перемножение | CUDA | *в разработке* |
+| 4 | Параллельное перемножение | CUDA | [Отчет](lab4/README.md)|
 
 ## Структура репозитория
 
@@ -35,7 +35,12 @@
 │ ├── graph_speedup_mpi.png     
 │ └── README.md  
 |
-├── lab4/ # CUDA (в разработке)
+├── lab4/ # CUDA 
+| ├── main.cu              
+│ ├── verify.py                           
+│ ├── graph_time_mpi.png       
+│ ├── graph_speedup_mpi.png     
+│ └── README.md 
 │
 │── .gitignore
 └── README.md 
