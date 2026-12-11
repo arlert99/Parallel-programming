@@ -57,3 +57,9 @@ desktop.ini
 *.bak
 *~
 *.swp
+
+*.ppm
+*.csv
+run_and_plot.py
+CycleTimer.h
+ppm.cpp
