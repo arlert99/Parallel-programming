@@ -8,6 +8,7 @@
 | 2 | Параллельное перемножение | OpenMP | [Отчёт](lab2/README.md) |
 | 3 | Параллельное перемножение | MPI | [Отчет](lab3/README.md) |
 | 4 | Параллельное перемножение | CUDA | [Отчет](lab4/README.md)|
+| 5 | Генерация фрактала Мандельброта | `std::thread` | [Отчёт](lab5/README.md) |
 
 ## Структура репозитория
 
@@ -41,6 +42,15 @@
 │ ├── graph_time_cuda.png       
 │ ├── graph_speedup_cuda.png     
 │ └── README.md 
+│
+├── lab5/ # std::thread (Mandelbrot)
+│ ├── main.cpp
+│ ├── mandelbrotSerial.cpp
+│ ├── mandelbrotThread.cpp
+│ ├── speedup_block_view1.png
+│ ├── speedup_block_views.png
+│ ├── speedup_rr.png
+│ └── README.md
 │
 │── .gitignore
 └── README.md 
